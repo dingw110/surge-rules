@@ -1,0 +1,83 @@
+# Claude | Surge RULE-SET | 2026-12-25 (Optimized)
+# 在 [Rule] 中引用远程规则集：
+#   RULE-SET,https://raw.githubusercontent.com/dingw110/surge-rules/main/rules/claude.list,Claude
+#
+# 使用要点（防封关键）：
+# 1. 规则位置必须放在 Google / Apple / GitHub / GEOIP / FINAL 之前。
+# 2. Claude 策略组请固定单一支持地区（美/日/英/新）的干净节点，勿用自动测速乱跳，严禁混入香港节点。
+# 3. 建议在主配置中对 QUIC（UDP 443）做 REJECT，或确保所选节点稳定支持 UDP 转发。
+
+# 1. 网页、App、API、Console、Code、Cowork、Artifacts 和 MCP
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,claude.app
+DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,claudemcpcontent.com
+DOMAIN-SUFFIX,claudemcpclient.com
+DOMAIN-SUFFIX,clau.de
+DOMAIN-SUFFIX,modelcontextprotocol.io
+
+# 社区清单补充的站点、开发环境及短链接
+DOMAIN-SUFFIX,ant.dev
+DOMAIN-SUFFIX,anthropic.team
+DOMAIN-SUFFIX,antspace.dev
+DOMAIN-SUFFIX,chatbotclaude.com
+DOMAIN-SUFFIX,claude.dev
+DOMAIN-SUFFIX,claude.new
+DOMAIN-SUFFIX,claude.site
+DOMAIN-SUFFIX,claudeacademy.com
+DOMAIN-SUFFIX,claudepages.dev
+DOMAIN-SUFFIX,claudestudio.com
+DOMAIN,anthropic.com.cdn.cloudflare.net
+DOMAIN,servd-anthropic-website.b-cdn.net
+DOMAIN,anthropic-com.ghost.io
+
+# 2. 登录、身份验证、人机验证与反欺诈（含共享服务）
+DOMAIN,anthropic.auth0.com
+DOMAIN,accounts.google.com
+DOMAIN,oauth2.googleapis.com
+DOMAIN,www.gstatic.com
+DOMAIN,challenges.cloudflare.com
+DOMAIN-SUFFIX,withpersona.com
+DOMAIN-SUFFIX,frompersona.com
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN-SUFFIX,recaptcha.net
+DOMAIN,api.sift.com
+DOMAIN,cdn.sift.com
+DOMAIN,api3.siftscience.com
+DOMAIN,cdn.siftscience.com
+# 如需用「通过 Apple 登录」Claude 再取消下一行注释（默认注释，避免影响国区 Apple ID）
+# DOMAIN,appleid.apple.com
+
+# 3. 网页支付与账单（共享，其他商户也会匹配）
+# stripe.com 覆盖 js、api、checkout、billing、hooks、invoice、q 等子域
+DOMAIN-SUFFIX,stripe.com
+DOMAIN-SUFFIX,stripe.network
+DOMAIN-SUFFIX,stripecdn.com
+DOMAIN-SUFFIX,stripeassets.com
+DOMAIN-SUFFIX,link.com
+DOMAIN,pay.google.com
+DOMAIN,payments.google.com
+# 如需用 Apple Pay 支付 Claude 再取消下面两行注释
+# DOMAIN,applepay.cdn-apple.com
+# DOMAIN,apple-pay-gateway.apple.com
+
+# 4. 下载、客服、功能配置（含 Statsig 完整动态备用域）及诊断（共享）
+DOMAIN,storage.googleapis.com
+DOMAIN,raw.githubusercontent.com
+DOMAIN,cdn.growthbook.io
+DOMAIN,cdn.usefathom.com
+DOMAIN-SUFFIX,statsigapi.net
+DOMAIN-SUFFIX,statsigcdn.com
+DOMAIN,api.statsig.com
+DOMAIN-SUFFIX,featureassets.org
+DOMAIN-SUFFIX,featuregates.org
+DOMAIN-SUFFIX,assetsconfigcdn.org
+DOMAIN-SUFFIX,prodregistryv2.org
+DOMAIN-SUFFIX,beyondwickedmapping.org
+DOMAIN-SUFFIX,ingest.us.sentry.io
+DOMAIN-SUFFIX,us5.datadoghq.com
+DOMAIN-SUFFIX,intercom.io
+DOMAIN-SUFFIX,intercomcdn.com
+DOMAIN-SUFFIX,intercomassets.com
