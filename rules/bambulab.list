@@ -1,0 +1,16 @@
+# NAME: Bambu Lab
+# DESC: Bambu Lab printers, Bambu Handy, cloud MQTT, MakerWorld and camera P2P streaming (direct)
+# UPDATED: 2026-12-27
+
+DOMAIN-SUFFIX,bambulab.cn
+DOMAIN-SUFFIX,bambulab.com
+DOMAIN-SUFFIX,bblmw.com
+DOMAIN-SUFFIX,bblmw.cn
+DOMAIN-SUFFIX,makerworld.com.cn
+DOMAIN-SUFFIX,makerworld.com
+DOMAIN-SUFFIX,kalay.net.cn
+DOMAIN-SUFFIX,iotcplatform.com
+DOMAIN-SUFFIX,tutk.com
+DOMAIN-SUFFIX,agora.io
+DOMAIN-SUFFIX,agoralab.co
+DOMAIN-SUFFIX,sd-rtn.com

@@ -1,6 +1,6 @@
 # NAME: Japan Services
-# DESC: ANA, Toyota Wallet and LINE
-# UPDATED: 2026-07-11
+# DESC: ANA, Toyota Wallet, LINE, CUniq and IFMobile
+# UPDATED: 2026-12-27
 
 DOMAIN-SUFFIX,ana.co.jp
 DOMAIN-SUFFIX,ana.com
@@ -169,3 +169,5 @@ DOMAIN-SUFFIX,live-api.line-apps.com
 DOMAIN-SUFFIX,game.line.me
 DOMAIN-SUFFIX,game.line-apps.com
 DOMAIN-SUFFIX,game.line-scdn.net
+DOMAIN,www.cuniq.jp
+DOMAIN,www.ifmobile.jp
