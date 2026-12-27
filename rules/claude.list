@@ -30,6 +30,7 @@ DOMAIN-SUFFIX,claudeacademy.com
 DOMAIN-SUFFIX,claudepages.dev
 DOMAIN-SUFFIX,claudestudio.com
 DOMAIN,anthropic.com.cdn.cloudflare.net
+DOMAIN,claude.ai.cdn.cloudflare.net
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,anthropic-com.ghost.io
 
@@ -43,6 +44,8 @@ DOMAIN-SUFFIX,withpersona.com
 DOMAIN-SUFFIX,frompersona.com
 DOMAIN-SUFFIX,hcaptcha.com
 DOMAIN-SUFFIX,recaptcha.net
+DOMAIN-SUFFIX,arkoselabs.com
+DOMAIN-SUFFIX,funcaptcha.com
 DOMAIN,api.sift.com
 DOMAIN,cdn.sift.com
 DOMAIN,api3.siftscience.com
@@ -71,6 +74,7 @@ DOMAIN,cdn.usefathom.com
 DOMAIN-SUFFIX,statsigapi.net
 DOMAIN-SUFFIX,statsigcdn.com
 DOMAIN,api.statsig.com
+DOMAIN-SUFFIX,statsig.com
 DOMAIN-SUFFIX,featureassets.org
 DOMAIN-SUFFIX,featuregates.org
 DOMAIN-SUFFIX,assetsconfigcdn.org
@@ -78,6 +82,8 @@ DOMAIN-SUFFIX,prodregistryv2.org
 DOMAIN-SUFFIX,beyondwickedmapping.org
 DOMAIN-SUFFIX,ingest.us.sentry.io
 DOMAIN-SUFFIX,us5.datadoghq.com
+DOMAIN-SUFFIX,browser-intake-datadoghq.com
+DOMAIN-SUFFIX,browser-intake-us5-datadoghq.com
 DOMAIN-SUFFIX,intercom.io
 DOMAIN-SUFFIX,intercomcdn.com
 DOMAIN-SUFFIX,intercomassets.com
