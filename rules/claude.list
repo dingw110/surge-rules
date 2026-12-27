@@ -50,6 +50,10 @@ DOMAIN,api.sift.com
 DOMAIN,cdn.sift.com
 DOMAIN,api3.siftscience.com
 DOMAIN,cdn.siftscience.com
+DOMAIN-SUFFIX,fpjs.io
+DOMAIN-SUFFIX,fpcdn.io
+DOMAIN-SUFFIX,fptls.com
+DOMAIN-SUFFIX,fingerprint.com
 # 如需用「通过 Apple 登录」Claude 再取消下一行注释（默认注释，避免影响国区 Apple ID）
 # DOMAIN,appleid.apple.com
 
