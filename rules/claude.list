@@ -42,14 +42,14 @@ DOMAIN,www.gstatic.com
 DOMAIN,challenges.cloudflare.com
 DOMAIN-SUFFIX,withpersona.com
 DOMAIN-SUFFIX,frompersona.com
+DOMAIN-SUFFIX,yoti.com
 DOMAIN-SUFFIX,hcaptcha.com
 DOMAIN-SUFFIX,recaptcha.net
 DOMAIN-SUFFIX,arkoselabs.com
 DOMAIN-SUFFIX,funcaptcha.com
 DOMAIN,api.sift.com
 DOMAIN,cdn.sift.com
-DOMAIN,api3.siftscience.com
-DOMAIN,cdn.siftscience.com
+DOMAIN-SUFFIX,siftscience.com
 DOMAIN-SUFFIX,fpjs.io
 DOMAIN-SUFFIX,fpcdn.io
 DOMAIN-SUFFIX,fptls.com
@@ -74,7 +74,7 @@ DOMAIN,payments.google.com
 DOMAIN,storage.googleapis.com
 DOMAIN,raw.githubusercontent.com
 DOMAIN,cdn.growthbook.io
-DOMAIN,cdn.usefathom.com
+DOMAIN-SUFFIX,usefathom.com
 DOMAIN-SUFFIX,statsigapi.net
 DOMAIN-SUFFIX,statsigcdn.com
 DOMAIN,api.statsig.com
@@ -84,10 +84,17 @@ DOMAIN-SUFFIX,featuregates.org
 DOMAIN-SUFFIX,assetsconfigcdn.org
 DOMAIN-SUFFIX,prodregistryv2.org
 DOMAIN-SUFFIX,beyondwickedmapping.org
-DOMAIN-SUFFIX,ingest.us.sentry.io
+DOMAIN-SUFFIX,us.sentry.io
 DOMAIN-SUFFIX,us5.datadoghq.com
 DOMAIN-SUFFIX,browser-intake-datadoghq.com
 DOMAIN-SUFFIX,browser-intake-us5-datadoghq.com
 DOMAIN-SUFFIX,intercom.io
 DOMAIN-SUFFIX,intercomcdn.com
 DOMAIN-SUFFIX,intercomassets.com
+DOMAIN-SUFFIX,intercom-messenger.com
+DOMAIN,fcmtoken.googleapis.com
+
+# 5. Anthropic 专属 IP 段（AS399358 及 GCP BYOIP，加 no-resolve 避免触发本地 DNS）
+IP-CIDR,160.79.104.0/21,no-resolve
+IP-CIDR,153.61.208.0/20,no-resolve
+IP-CIDR,153.61.224.0/22,no-resolve
